@@ -1,7 +1,7 @@
 {
-  "name": "firefly",
+  "name": "astro-theme-emberfly",
   "type": "module",
-  "version": "6.17.0",
+  "version": "0.1.0",
   "engines": {
     "node": ">=22.23.4"
   },
@@ -62,7 +62,7 @@
     "expressive-code-collapsible": "^0.1.0",
     "expressive-code-language-badge": "^1.1.0",
     "github-slugger": "^2.0.0",
-    "glob": "^13.0.7",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "hast-util-from-html": "^2.1.0",
     "hastscript": "^9.0.3",
