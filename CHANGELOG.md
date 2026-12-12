@@ -1,6 +1,24 @@
 # Changelog
 
-## 0.1.0（2026-12-12，未发布）
+## 0.1.1（2026-12-12）
+
+依赖安全补丁（A 批，全部为补丁级，不改动任何业务代码）：通过 `pnpm-workspace.yaml` 的 `overrides` 精确钉版本。
+
+| 包 | 版本 | 公告类型 |
+|---|---|---|
+| `js-yaml` | 3.15.1 → 3.15.2 | DoS（合并键无上限） |
+| `zod` | 4.4.3 → 4.6.7 | 超大对象校验耗尽内存 |
+| `ws` | 8.21.0 / 8.22.0 → 8.23.0 | 内存耗尽 DoS |
+| `svgo` | 2.8.3 → 2.8.4、4.0.2 → 4.1.0 | `removeScripts` 可留可执行链接 |
+| `colord` | 2.9.3 → 2.9.4 | 超长输入解析慢 |
+| `postcss-selector-parser` | 6.0.10 / 6.1.4 → 6.1.5 | 选择器解析平方复杂度 |
+| `brace-expansion` | 1.1.18 → 1.1.21、2.1.4 → 2.1.7 | 递归展开 DoS |
+
+效果：`pnpm audit` 告警 24 → **9** 条（剩余均为构建期工具链的跨 major 项：`serialize-javascript`、`minimatch`、`glob`、`css-what`，等上游或专项验证）。
+
+验证：`pnpm type-check` 通过；`ASTRO_COMPILER_WASI=1 pnpm build` 除 pagefind 外全部通过。
+
+## 0.1.0（2026-12-12，首个版本）
 
 首个以 **Emberfly** 名义的版本，派生自 [Firefly](https://github.com/CuteLeaf/Firefly) `v6.17.0`（上游提交 `5de25c4`）。
 
