@@ -1,9 +1,18 @@
+> **Emberfly（萤烬）** — 本项目是 [Firefly](https://github.com/CuteLeaf/Firefly) 的派生主题模板，遵循 MIT 许可。
+>
+> 与上游的差异：默认关闭音乐播放器、看板娘、樱花特效、番组 / VNDB / 相册等二次元模块，导航与侧栏同步精简，示例内容改为安全与运维向占位文章；不做组件级重构，改动集中在 `src/config/` 的配置取值。
+>
+> 上游作者署名与版权声明见 `LICENSE`（saicaca / CuteLeaf）；本仓库的 `docs/` 为上游文档，未做改动。
+
 
 <img src="./docs/images/1131.png" width = "350" height = "500" alt="Firefly" align=right />
 
 <div align="center">
 
-# 流萤 / Firefly 
+# Emberfly / 萤烬
+
+> 上游项目名为 Firefly（流萤），本模板在其基础上做配置级精简。
+
 > 一款清新美观的 Astro 静态博客主题模板
 > 
 > ![Node.js >= 22](https://img.shields.io/badge/node.js-%3E%3D22-brightgreen) 
